@@ -1,10 +1,11 @@
+from unicodedata import name
 import numpy as np
 # safe imports for optional plotting and fonics back-end
 import matplotlib.pyplot as plt
 import matplotlib.animation as animation
 
 try:
-    import fonics
+    import fenics
 except Exception:
     fonics = None
 
@@ -150,7 +151,7 @@ def save_frames(u0, out_dir="viz_frames", m=1.5, dx=1.0, dt=None, n_frames=10, t
     return filenames
 
 
-def animate_numerical(u0, out_path=None, m=1.5, dx=1.0, dt=None, n_frames=50, t_final=1.0, fps=10, cmap="inferno", show=True, T=None):
+def animate_numerical(u0, out_path="PDENoWind", m=1.5, dx=1.0, dt=None, n_frames=50, t_final=1.0, fps=10, cmap="inferno", show=True, T=None):
     """Create and optionally save a matplotlib animation of the numerical PME solution.
 
     - If out_path is provided, the function will attempt to save the animation. It first
@@ -227,4 +228,5 @@ def animate_heatmap(m=1.5, b=1.0, shape=20):
     ani = animation.FuncAnimation(fig, animate, frames=1000, interval=1)
     plt.show()
 
-animate_heatmap()
+if __name__ == "__main__":
+    animate_numerical(u0=np.pad(np.ones((10,10)), 5), out_path="PDENoWind.mp4", m=1.5, dx=1.0, dt=None, n_frames=100, t_final=5.0, fps=20, cmap="inferno", show=True, T=None)

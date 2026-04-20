@@ -1,0 +1,53 @@
+
+================================================================================
+PARAMETER SWEEP WITH WIND - SUMMARY
+================================================================================
+
+Overall Statistics:
+  Total simulations: 1500
+  Successful runs: 623
+  Mean speed: 2.380814
+  Std dev: 5.782219
+  Min speed: 0.014819
+  Max speed: 80.870568
+
+Effect of Wind Norm:
+  Wind norm 20.0: mean=0.815401, std=2.551799
+  Wind norm 40.0: mean=0.980644, std=1.774679
+  Wind norm 60.0: mean=2.096161, std=5.854234
+  Wind norm 80.0: mean=1.424052, std=2.108874
+  Wind norm 100.0: mean=1.645345, std=2.228628
+  Wind norm 120.0: mean=1.976971, std=3.644186
+  Wind norm 140.0: mean=2.219167, std=3.158693
+  Wind norm 160.0: mean=2.395883, std=2.462966
+  Wind norm 180.0: mean=4.942142, std=8.717805
+  Wind norm 200.0: mean=5.162366, std=12.369118
+
+Effect of Number of Needles:
+  100 needles: mean=2.402741, std=7.485636
+  175 needles: mean=2.045631, std=3.035732
+  250 needles: mean=2.224161, std=5.968569
+  325 needles: mean=2.165304, std=4.395811
+  400 needles: mean=2.968950, std=6.380007
+
+Effect of Scatter Index:
+  Scatter 0.50: mean=0.998962, std=1.224927
+  Scatter 1.00: mean=1.693090, std=6.443695
+  Scatter 1.50: mean=1.291374, std=2.540429
+  Scatter 2.00: mean=2.706511, std=7.860644
+  Scatter 2.50: mean=2.665074, std=4.941853
+  Scatter 3.00: mean=2.829605, std=5.867818
+
+Effect of Tilt Index:
+  Tilt 0.15: mean=2.898937, std=7.097618
+  Tilt 0.20: mean=3.004745, std=8.258430
+  Tilt 0.25: mean=2.069039, std=3.902274
+  Tilt 0.30: mean=1.797063, std=2.874269
+  Tilt 0.35: mean=2.189683, std=5.113919
+
+Correlation with Speed:
+  Wind norm: r=0.2114
+  Number of needles: r=0.0317
+  Scatter index: r=0.0895
+  Tilt index: r=-0.0652
+================================================================================

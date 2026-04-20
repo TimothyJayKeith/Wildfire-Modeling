@@ -1,0 +1,49 @@
+
+================================================================================
+PARAMETER SWEEP SUMMARY
+================================================================================
+
+Overall Statistics:
+  Total simulations: 539
+  Successful runs: 539
+  Mean speed: 0.073581
+  Std dev: 0.112001
+  Min speed: 0.002843
+  Max speed: 1.320787
+
+Effect of Number of Needles:
+  50 needles: mean=0.069273, std=0.116240
+  125 needles: mean=0.067948, std=0.159785
+  200 needles: mean=0.090519, std=0.111382
+  275 needles: mean=0.052474, std=0.047693
+  350 needles: mean=0.088036, std=0.133681
+  425 needles: mean=0.081361, std=0.106899
+  500 needles: mean=0.065457, std=0.060576
+
+Effect of Scatter Index:
+  Scatter 0.25: mean=0.045775, std=0.185157
+  Scatter 0.75: mean=0.034814, std=0.041990
+  Scatter 1.25: mean=0.059755, std=0.082417
+  Scatter 1.75: mean=0.048294, std=0.038435
+  Scatter 2.25: mean=0.059540, std=0.057058
+  Scatter 2.75: mean=0.086476, std=0.135378
+  Scatter 3.25: mean=0.087644, std=0.110654
+  Scatter 3.75: mean=0.071074, std=0.059824
+  Scatter 4.25: mean=0.079787, std=0.073446
+  Scatter 4.75: mean=0.092663, std=0.096837
+  Scatter 5.25: mean=0.143569, std=0.180325
+
+Effect of Tilt Index:
+  Tilt 0.10: mean=0.066909, std=0.076519
+  Tilt 0.15: mean=0.078978, std=0.118558
+  Tilt 0.20: mean=0.084939, std=0.142480
+  Tilt 0.25: mean=0.057519, std=0.056046
+  Tilt 0.30: mean=0.073381, std=0.152981
+  Tilt 0.35: mean=0.073117, std=0.082407
+  Tilt 0.40: mean=0.080225, std=0.117292
+
+Correlation with Speed:
+  Number of needles: r=0.0082
+  Scatter index: r=0.2192
+  Tilt index: r=0.0106
+================================================================================

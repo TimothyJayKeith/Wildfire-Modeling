@@ -18,7 +18,7 @@ def scatter_needles(num_needles, a=0.01, b = lambda x, y: 0.008*x + 0.1*y*(1-x**
         h_direc = h_direc/np.linalg.norm(h_direc)
         v_direc = np.random.normal(1.0, tilt_index) % 2 - 1
         # scalar_inter_locations = np.random.normal(0.0, 1/4, num_inters)
-        scalar_inter_locations = (np.random.rand(num_inters) - .5)
+        scalar_inter_locations = (10*np.random.rand(num_inters) - 5)
         vector_inter_locations = [loc*h_direc*(1-np.abs(v_direc)) + evol_list[i][0] for loc in scalar_inter_locations]
         w = np.dot(wind, h_direc)
         times_hit = [positive(x/(np.sign(x)*a + b(v_direc, w))) + evol_list[i][1] for x in scalar_inter_locations]
@@ -27,6 +27,6 @@ def scatter_needles(num_needles, a=0.01, b = lambda x, y: 0.008*x + 0.1*y*(1-x**
     return evol_list
 
 if __name__ == "__main__":
-    evol_list = scatter_needles(10000, wind=[20,20])
+    evol_list = scatter_needles(100)
     plt.scatter([point[0][0] for point in evol_list], [point[0][1] for point in evol_list])
     plt.show()
